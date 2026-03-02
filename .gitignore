@@ -1,0 +1,16 @@
+build/
+frontend/dist/
+frontend/node_modules/
+frontend/package.json.md5
+.env
+.env.*
+*.log
+.vscode/
+*.db
+*.sqlite
+*.sqlite3
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
